@@ -1,5 +1,8 @@
 Welcome to the blueplanet wiki!
 
+**Website**
+[https://aswinkv28.wixsite.com/blueplanet](https://aswinkv28.wixsite.com/blueplanet)
+
 **State Space Model**
 ![https://github.com/BluePlanetComplexity/blueplanet/raw/main/images/cocreate-document-diagram.svg](https://github.com/BluePlanetComplexity/blueplanet/raw/main/images/cocreate-document-diagram.svg)
 
